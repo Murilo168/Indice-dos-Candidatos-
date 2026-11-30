@@ -1,11 +1,11 @@
-# Projeto Índices 2.0 — Java + SQLite
+# Projeto Índices 3.0 — Java + SQLite
 
 Atualização didática do sistema da atividade **República dos Dados**. O aluno
 continua digitando resultados já calculados; o Java não faz percentuais nem
-médias. A versão 2.0 preserva cada análise em um arquivo SQLite e permite
+médias. A versão 3.0 preserva cada análise em um arquivo SQLite e permite
 consultar o histórico depois de fechar e abrir o programa.
 
-## O que mudou na versão 2.0
+## O que mudou na versão 3.0
 
 - banco local `dados/indices.db`, criado automaticamente;
 - opção para salvar uma nova análise sem apagar as anteriores;
